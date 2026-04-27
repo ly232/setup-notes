@@ -1,0 +1,9 @@
+# Set up larger context for Ollama.
+#
+# Register with `ollama create qwen-8k -f qwen2.5-coder:7b.mf`
+
+FROM qwen2.5-coder:7b
+# Set context to 8192
+PARAMETER num_ctx 8192
+# Optimize for 32GB RAM
+PARAMETER num_thread 8
